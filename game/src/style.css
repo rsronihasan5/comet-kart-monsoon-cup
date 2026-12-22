@@ -1,0 +1,9 @@
+/* Comet Kart page shell: one centred 16:9 stage, nothing else on screen. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10142b; height: 100%; }
+body { display: grid; place-items: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#stage { position: relative; width: min(100vw, 177.78vh); }
+#game { display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 4px #232a52; background: #79c7e3; }
+#fallback { position: absolute; inset: auto 12px 10px 12px; margin: 0; color: #fff;
+  font-size: 14px; text-shadow: 0 1px 3px #000; pointer-events: none; opacity: 0; }
